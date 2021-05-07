@@ -61,7 +61,7 @@ _Region_: **EU (Stockholm) eu-north-1**
 
 3. Кликаем на копку **Edit**.
 
-4. Устанавливаем следующие значения:
+4. Устанавливаем следующие значения:  
 _Static website hosting_: **Enable**  
 _Hosting type_: **Host a static website**  
 _Index document_:**index.html**  
