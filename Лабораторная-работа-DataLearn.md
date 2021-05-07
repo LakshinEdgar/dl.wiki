@@ -99,9 +99,9 @@ _Error document_: **error.html**
 ![](https://github.com/LakshinEdgar/dl/blob/main/images/23.png)
 
 4. Кликните на кнопку **Save changes**.
-5. Обновите страницу браузера, на которой была ошибка 403. После перезагрузки страницы должно все работать корректно
+5. Обновите страницу браузера, на которой была ошибка 403. После перезагрузки страницы должно все работать корректно.
 ![](https://github.com/LakshinEdgar/dl/blob/main/images/24.png)
-6. Попробуйте добавить / и любой символ после него к адресу нашей страницы и нажать кнопку Enter. В результате должна загрузиться наша страница error.html.
+6. Попробуйте добавить / и любой символ после него к адресу нашей страницы и нажать кнопку Enter. В результате должна загрузиться страница error.html.
 ![](https://github.com/LakshinEdgar/dl/blob/main/images/25.png)
 ![](https://github.com/LakshinEdgar/dl/blob/main/images/26.png)
 
