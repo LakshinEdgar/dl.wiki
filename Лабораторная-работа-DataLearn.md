@@ -40,7 +40,7 @@ _Region_: **EU (Stockholm) eu-north-1**
 ![](https://github.com/LakshinEdgar/dl/blob/main/images/9.png)
 
 10. Кликаем на кнопку **Add files** и загружаем 2 html файла из локального компьютера error.html и index.html.
-Скачать их можно на локальный компьютер можно [отсюда](https://github.com/LakshinEdgar/dl)
+Скачать их можно на локальный компьютер [отсюда](https://github.com/LakshinEdgar/dl)
 ![](https://github.com/LakshinEdgar/dl/blob/main/images/10.png)
 ![](https://github.com/LakshinEdgar/dl/blob/main/images/11.png)
 
