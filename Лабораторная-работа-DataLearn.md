@@ -62,10 +62,10 @@ _Region_: **EU (Stockholm) eu-north-1**
 3. Кликаем на копку **Edit**.
 
 4. Устанавливаем следующие значения:
-_Static website hosting_: **Enable**
-_Hosting type_: **Host a static website**
-_Index document_:**index.html**
-_Error document_:**error.html**
+_Static website hosting_: **Enable**  
+_Hosting type_: **Host a static website**  
+_Index document_:**index.html**  
+_Error document_:**error.html**  
 ![](https://github.com/LakshinEdgar/dl/blob/main/images/18.png)
 
 5. Кликаем на кнопку **Save changes**.
