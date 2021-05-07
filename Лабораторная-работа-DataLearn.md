@@ -53,7 +53,7 @@ _Region_: **EU (Stockholm) eu-north-1**
 
 
 ### Включаем Static Website Hosting
-1. Переходим на вкладку _Properties-.
+1. Переходим на вкладку _Properties_.
 ![](https://github.com/LakshinEdgar/dl/blob/main/images/16.png)
 
 2. Скроллим до самой нижней части страницы и находим блок _Static website hosting_.
