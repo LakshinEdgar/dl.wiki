@@ -64,8 +64,8 @@ _Region_: **EU (Stockholm) eu-north-1**
 4. Устанавливаем следующие значения:  
 _Static website hosting_: **Enable**  
 _Hosting type_: **Host a static website**  
-_Index document_:**index.html**  
-_Error document_:**error.html**  
+_Index document_: **index.html**  
+_Error document_: **error.html**  
 ![](https://github.com/LakshinEdgar/dl/blob/main/images/18.png)
 
 5. Кликаем на кнопку **Save changes**.
@@ -76,7 +76,7 @@ _Error document_:**error.html**
 ![](https://github.com/LakshinEdgar/dl/blob/main/images/20.png)
 
 ### Настраиваем политику доступа к нашему Bucket
-1. Вернитесь в сервис _S3_ и перейлите на вкладку _Permissions_.
+1. Вернитесь в сервис _S3_ и перейдите на вкладку _Permissions_.
 ![](https://github.com/LakshinEdgar/dl/blob/main/images/21.png)
 
 2. В блоке _Bucket policy_ нажмите на кнопку **Edit**.
