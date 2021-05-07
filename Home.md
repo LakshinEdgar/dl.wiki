@@ -83,14 +83,26 @@ section. Переходим по ссылке.
 2. В блоке Bucket policy нажмите на кнопку Edit.
 ![](https://github.com/LakshinEdgar/dl/blob/main/images/22.png)
 
-3.
+3. В блоке Policy вставляем кусок JSON-файла ниже. <BUCKET_ARN> необходимо заменить на ваш ARN. Он указан выше поля для ввода.
+Убедитесь, что символы /* присутствуют в коде, который вы только что вставили, т.к. именно эти символы открывают доступ ко всем объектам в Bucket
 ```json
 {
-   "Version":"2012-10-17",
-   "Statement":[{
-      "Sid":"PublicReadGetObject",
-      "Effect":"Allow",
-      "Principal": "*",
-      "Action":["s3:GetObject"],
-      "Resource":["<BUCKET_ARN>/*"]
-     }]}```
+ "Version":"2012-10-17",
+ "Statement":[{ 
+     "Sid":"PublicReadGetObject", 
+     "Effect":"Allow", 
+     "Principal": "*", 
+     "Action":["s3:GetObject"], 
+     "Resource":["<BUCKET_ARN>/*"] 
+     }] 
+}
+```
+![](https://github.com/LakshinEdgar/dl/blob/main/images/23.png)
+
+4. Кликните на кнопку Save changes.
+5. Обновите страницу браузера, на которой была ошибка 403. После перезагрузки страницы должно все работать корректно
+![](https://github.com/LakshinEdgar/dl/blob/main/images/24.png)
+6. Попробуйте добавить / и любой символ после него к адресу нашей страницы и нажать кнопку Enter. В результате должна загрузиться наша страница error.html.
+![](https://github.com/LakshinEdgar/dl/blob/main/images/25.png)
+![](https://github.com/LakshinEdgar/dl/blob/main/images/26.png)
+
